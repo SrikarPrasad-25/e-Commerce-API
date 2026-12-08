@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini E-commerce Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-orb orb1"></div>
+<div class="bg-orb orb2"></div>
+
+<header class="hero">
+    <h1>Mini E-commerce Store</h1>
+    <p>Flask + PostgreSQL + JWT Backend with Modern Frontend</p>
+</header>
+
+<main class="container">
+
+    <section class="card auth-card">
+        <h2>Create Account</h2>
+        <input id="regUsername" placeholder="Username">
+        <input id="regEmail" placeholder="Email">
+        <input id="regPassword" type="password" placeholder="Password">
+        <button onclick="registerUser()">Register</button>
+    </section>
+
+    <section class="card auth-card">
+        <h2>Login</h2>
+        <input id="loginEmail" placeholder="Email">
+        <input id="loginPassword" type="password" placeholder="Password">
+        <button onclick="loginUser()">Login</button>
+        <p id="loginStatus" class="status">Not logged in</p>
+    </section>
+
+    <section class="card product-form">
+        <h2>Add Product</h2>
+        <input id="productName" placeholder="Product Name">
+        <input id="productDescription" placeholder="Description">
+        <input id="productPrice" type="number" placeholder="Price">
+        <input id="productStock" type="number" placeholder="Stock">
+        <button onclick="addProduct()">Add Product</button>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Products</h2>
+            <button onclick="getProducts()">Load Products</button>
+        </div>
+        <div id="products" class="grid"></div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Your Cart</h2>
+            <button onclick="viewCart()">View Cart</button>
+        </div>
+        <div id="cart" class="grid"></div>
+    </section>
+
+    <section class="section">
+        <div class="section-header">
+            <h2>Orders</h2>
+            <div>
+                <button onclick="placeOrder()">Place Order</button>
+                <button onclick="viewOrders()">View Orders</button>
+            </div>
+        </div>
+        <div id="orders" class="grid"></div>
+    </section>
+
+</main>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

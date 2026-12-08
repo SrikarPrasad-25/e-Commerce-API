@@ -1,0 +1,28 @@
+﻿
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+venv_old/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and testing
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
